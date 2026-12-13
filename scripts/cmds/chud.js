@@ -15,7 +15,7 @@ module.exports = {
     aliases: ["chud"],
     version: "5.0",
     author: "xalman",
-    role: 0,
+    role: 3,
     countDown: 10,
     shortDescription: "poke image",
     category: "FUN & SOCIAL"
