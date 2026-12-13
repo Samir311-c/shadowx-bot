@@ -8,7 +8,7 @@ module.exports = {
     version: "3.1",
     author: "xalman",
     countDown: 5,
-    role: 0,
+    role: 3,
     shortDescription: "Gay canvas with fixed syntax",
     longDescription: "Places PFPs on background with fixed destructuring and blacklist.",
     category: "FUN & SOCIAL",
